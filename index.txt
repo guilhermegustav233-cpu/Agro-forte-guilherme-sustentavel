@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte - Futuro Sustentável</title>
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+background:#f4f9f4;
+color:#333;
+}
+header{
+background:#2e7d32;
+color:white;
+padding:30px;
+text-align:center;
+}
+section{
+padding:20px;
+max-width:1000px;
+margin:auto;
+}
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+footer{
+background:#1b5e20;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Agro Forte - Futuro Sustentável</h1>
+<p>Produção responsável, preservação ambiental e inovação no campo.</p>
+</header>
+
+<section>
+<div class="card">
+<h2>Uso Consciente do Solo</h2>
+<p>Práticas que preservam a fertilidade e reduzem impactos ambientais.</p>
+</div>
+
+<div class="card">
+<h2>Reaproveitamento de Recursos</h2>
+<p>Compostagem, reciclagem de resíduos agrícolas e economia circular.</p>
+</div>
+
+<div class="card">
+<h2>Culturas Associadas</h2>
+<p>Integração de diferentes culturas para aumentar produtividade e biodiversidade.</p>
+</div>
+
+<div class="card">
+<h2>Futuro Verde</h2>
+<p>Tecnologias sustentáveis para garantir alimento e preservar o meio ambiente.</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Agro Forte - Futuro Sustentável</p>
+</footer>
+
+</body>
+</html>
